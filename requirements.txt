@@ -1,0 +1,6 @@
+arxiv
+requests
+feedparser
+rich
+pymupdf
+beautifulsoup4
